@@ -1,154 +1,47 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="en-US">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>Pricing - IDS</title>
-  <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet"/>
-  <script defer>
-    function toggleMenu() {
-      document.getElementById('menu').classList.toggle('hidden');
-    }
-  </script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pricing &amp; Turnaround Times | Integral Data Systems</title>
+<meta name="description" content="Estimate hourly data preparation, compare dashboard and web scraping prices, and review 24-hour and 48-hour service options.">
+<link rel="canonical" href="https://integraldata.info/pricing/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Integral Data Systems">
+<meta property="og:title" content="Pricing &amp; Turnaround Times | Integral Data Systems">
+<meta property="og:description" content="Estimate hourly data preparation, compare dashboard and web scraping prices, and review 24-hour and 48-hour service options.">
+<meta property="og:url" content="https://integraldata.info/pricing/">
+<meta property="og:image" content="https://integraldata.info/logo.png">
+<meta property="og:image:alt" content="Integral Data Systems logo">
+<link rel="icon" href="/favicon.ico">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="preload" href="/assets/700Bold.woff" as="font" type="font/woff" crossorigin>
+<link rel="stylesheet" href="/assets/site.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://integraldata.info/#organization", "name": "Integral Data Systems", "legalName": "Integral Data Systems LLC", "url": "https://integraldata.info/", "email": "inquiries@integraldata.info", "logo": "https://integraldata.info/logo.png", "areaServed": ["United States", "South Carolina"]}, {"@type": "WebSite", "@id": "https://integraldata.info/#website", "name": "Integral Data Systems", "url": "https://integraldata.info/", "publisher": {"@id": "https://integraldata.info/#organization"}}, {"@type": "WebPage", "url": "https://integraldata.info/pricing/", "name": "Pricing & Turnaround Times | Integral Data Systems", "description": "Estimate hourly data preparation, compare dashboard and web scraping prices, and review 24-hour and 48-hour service options.", "isPartOf": {"@id": "https://integraldata.info/#website"}}]}</script>
+<script defer src="/assets/site.js"></script>
 </head>
-<body class="bg-gray-100 text-gray-800 flex flex-col min-h-screen">
-
-  <!-- Header -->
-  <header class="fixed inset-x-0 top-0 bg-white shadow z-50">
-    <div class="max-w-6xl mx-auto flex items-center justify-between px-4 py-4">
-      <a href="https://integraldata.info/" class="flex items-center space-x-3">
-        <img src="logo.png" alt="Logo" class="h-12 w-auto">
-        <span class="text-2xl font-bold text-blue-900">Integral Data Systems</span>
-      </a>
-      
-    <!-- Desktop-only burger -->
-    <button class="block md:hidden text-blue-900" onclick="toggleMenu()">
-      <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-              d="M4 6h16M4 12h16M4 18h16"/>
-      </svg>
-    </button>
-      
-      <nav class="hidden md:flex space-x-6">
-        <a href="https://integraldata.info/services/"     class="text-blue-700 hover:underline">Services</a>
-        <a href="https://integraldata.info/testimonials/" class="text-blue-700 hover:underline">Testimonials</a>
-        <a href="https://integraldata.info/portfolio/"    class="text-blue-700 hover:underline">Portfolio</a>
-        <a href="https://integraldata.info/pricing/"      class="text-blue-700 hover:underline">Pricing</a>
-        <a href="https://integraldata.info/faq/"          class="text-blue-700 hover:underline">FAQ</a>
-        <a href="https://integraldata.info/contact/"      class="text-blue-700 hover:underline">Contact</a>
-      </nav>
-    </div>
-
-    <nav id="menu" class="hidden md:hidden absolute top-full left-0 w-full bg-white shadow-md">
-      <div class="flex flex-col px-4 py-2 space-y-2">
-        <a href="https://integraldata.info/services/"     class="block text-blue-700 hover:bg-blue-50 rounded px-3 py-2">Services</a>
-        <a href="https://integraldata.info/testimonials/" class="block text-blue-700 hover:bg-blue-50 rounded px-3 py-2">Testimonials</a>
-        <a href="https://integraldata.info/portfolio/"    class="block text-blue-700 hover:bg-blue-50 rounded px-3 py-2">Portfolio</a>
-        <a href="https://integraldata.info/pricing/"      class="block text-blue-700 hover:bg-blue-50 rounded px-3 py-2">Pricing</a>
-        <a href="https://integraldata.info/faq/"          class="block text-blue-700 hover:bg-blue-50 rounded px-3 py-2">FAQ</a>
-        <a href="https://integraldata.info/contact/"      class="block text-blue-700 hover:bg-blue-50 rounded px-3 py-2">Contact</a>
-      </div>
-    </nav>
-    
-  </header>
-
-  
-  <main class="flex-grow pt-28 px-4 pb-6 max-w-6xl mx-auto">
-  <h1 class="text-3xl font-bold text-center text-blue-800 mb-6">Pricing</h1>
-  <table class="w-full max-w-4xl mx-auto table-auto border border-gray-300">
-    <thead class="bg-gray-200">
-      <tr>
-        <th class="border p-2">Service</th>
-        <th class="border p-2">Rate</th>
-        <th class="border p-2">Notes</th>
-      </tr>
-    </thead>
-    <tbody>
-      <tr>
-        <td class="border p-2">Data Cleanup & Prep</td>
-        <td class="border p-2">$60/hr</td>
-        <td class="border p-2">Includes PDFs, Excel, joins, formulas, etc.</td>
-      </tr>
-      <tr>
-        <td class="border p-2">Custom Dashboard</td>
-        <td class="border p-2">Starts at $300</td>
-        <td class="border p-2">Includes training</td>
-      </tr>
-      <tr>
-        <td class="border p-2">Web Scraping Scripts</td>
-        <td class="border p-2">$300–$900/project</td>
-        <td class="border p-2">Depends on complexity</td>
-      </tr>
-      <tr>
-        <td class="border p-2">Ongoing Support</td>
-        <td class="border p-2">$200/month</td>
-        <td class="border p-2">Covers 4 hours of maintenance</td>
-      </tr>
-      <tr>
-        <td class="border p-2">Expedited Service</td>
-        <td class="border p-2">$80/hr</td>
-        <td class="border p-2">Guaranteed results within 48 hours of completed SOW</td>
-      </tr>      <tr>
-        <td class="border p-2">Immediate Service</td>
-        <td class="border p-2">$100/hr</td>
-        <td class="border p-2">Guaranteed results within 24 hours of completed SOW</td>
-      </tr>  
-    </tbody>
-  </table>
-  <br>
-  <h1 class="pt-24 p-6 text-3xl font-bold text-center text-blue-800 mb-6">Customer Rewards</h1>
-  <table class="w-full max-w-4xl mx-auto table-auto border border-gray-300">
-    <thead class="bg-gray-200">
-      <tr>
-        <th class="border p-2">What do you do?</th>
-        <th class="border p-2">What do you get?</th>
-        <th class="border p-2">Notes</th>
-      </tr>
-    </thead>
-    <tbody>
-      <tr>
-        <td class="border p-2">Refer a friend</td>
-        <td class="border p-2">10% off your next SOW</td>
-        <td class="border p-2">Up to $100 discount value ($1000 value SOW)</td>
-      </tr>
-      <tr>
-        <td class="border p-2">Complete ten (10) SOWs with me in a calendar year</td>
-        <td class="border p-2">One free SOW up to $500</td>
-        <td class="border p-2">Only valid once per calendar year</td>
-      </tr>
-      <tr>
-        <td class="border p-2">Give us a 5 Star Rating</td>
-        <td class="border p-2">Recieve one free hour (or equivalent value) on your next SOW</td>
-        <td class="border p-2">Does not apply to Expedited Service or Immediate Service</td>
-      </tr>
-    </tbody>
-  </table> 
-  </main> 
-  <!-- Footer (unchanged) -->
-  <footer class="bg-white border-t py-6 mt-auto">
-    <div class="max-w-6xl mx-auto px-4 grid grid-cols-3 items-center">
-      <!-- Left: Copyright -->
-      <div class="text-gray-600">&copy; 2025 Integral Data Systems LLC</div>
-      <!-- Center: Contact Us -->
-      <div class="text-center">
-        <a href="https://integraldata.info/contact/"
-           class="bg-blue-600 hover:bg-blue-700 text-white px-5 py-2 rounded">
-          Contact Us
-        </a>
-      </div>
-      <!-- Right: Mail icon, right-aligned -->
-      <div class="flex justify-end">
-        <a href="mailto:inquiries@integraldata.info"
-           class="flex w-8 h-8 bg-gray-400 hover:bg-blue-600 rounded-full items-center justify-center transition-colors">
-          <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5 text-white"
-               fill="none" stroke="currentColor" viewBox="0 0 24 24">
-            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                  d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8m-18 8h18V8H3v8z"/>
-          </svg>
-        </a>
-      </div>
-    </div>
-  </footer>
-
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header><div class="wrap top"><a href="/" class="brand" aria-label="Integral Data Systems home"><img src="/assets/ids.webp" width="76" height="76" alt="IDS"><span>Integral Data Systems</span></a>
+<nav aria-label="Main" id="nav"><div class="dropdown"><a href="/services/">Services</a><button type="button" aria-expanded="false" aria-controls="sub" aria-label="Service links"><svg aria-hidden="true" class="ico down" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></button><div id="sub" hidden><a href="/services/pdf-data-extraction/">PDF data extraction</a><a href="/services/business-process-automation/">Business process automation</a><a href="/services/reporting-dashboards/">Reporting &amp; dashboards</a><a href="/services/altair-monarch/">Altair Monarch &amp; MDPS</a><a href="/services/salesforce/">Salesforce administration &amp; development</a><a href="/services/excel-vba/">Excel &amp; VBA development</a><a href="/services/web-scraping/">Web scraping &amp; data feeds</a></div></div><a href="/portfolio/">Portfolio</a><a aria-current="page" href="/pricing/">Pricing</a><a href="/faq/">FAQ</a></nav>
+<div class="tools"><button id="find" aria-label="Search site" aria-haspopup="dialog" hidden><svg aria-hidden="true" class="ico search" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M18 10.5a7.5 7.5 0 1 1-15 0 7.5 7.5 0 0 1 15 0Zm-2.2 5.3 5.2 5.2"/></svg></button><a class="btn small" href="/contact/">Contact us <svg aria-hidden="true" class="ico out" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+<button id="menu" aria-label="Navigation" aria-expanded="false" aria-controls="nav" hidden><svg aria-hidden="true" class="ico menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M2 6h20M2 12h20M2 18h20"/></svg><svg aria-hidden="true" class="ico close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5l14 14M19 5 5 19"/></svg></button></div></div></header>
+<dialog aria-labelledby="search-label"><div class="row"><h2 id="search-label">Search the site</h2><button id="dismiss" aria-label="Close search"><svg aria-hidden="true" class="ico close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5l14 14M19 5 5 19"/></svg></button></div>
+<input type="search" id="query" aria-label="Search pages" placeholder="Try Excel, pricing, or invoices">
+<div id="results" aria-live="polite"></div></dialog>
+<main id="main">
+<section class="intro"><div class="wrap"><h1>Pricing &amp; turnaround</h1><p>Use the rates below to plan your budget. We’ll confirm the scope, deadline, and cost with you before work starts.</p></div></section><section class="wrap section">
+<div class="price">
+<div><h2>Service rates</h2><table class="rates"><thead><tr><th>Service</th><th>Rate</th><th>Details</th></tr></thead><tbody><tr><th scope="row">Data cleanup &amp; prep</th><td>$60/hr</td><td>PDFs, Excel, joins, and formulas.</td></tr><tr><th scope="row">Custom dashboard</th><td>From $300</td><td>Includes training on your dashboard.</td></tr><tr><th scope="row">Web scraping scripts</th><td>$300 to $900</td><td>Per project, depending on complexity.</td></tr><tr><th scope="row">Ongoing support</th><td>$200/month</td><td>Covers four hours of maintenance.</td></tr><tr><th scope="row">Expedited service</th><td>$80/hr</td><td>Guaranteed results within 48 hours of a completed statement of work.</td></tr><tr><th scope="row">Immediate service</th><td>$100/hr</td><td>Guaranteed results within 24 hours of a completed statement of work.</td></tr></tbody></table>
+<p>For Salesforce, Monarch, or other custom work, <a href="/contact/">request a project quote</a>.</p></div>
+<aside id="estimate" hidden><h2>Cost estimator</h2>
+<label>Service<select id="kind"><option value="0">Data cleanup &amp; prep</option><option value="1">Custom dashboard</option><option value="2">Web scraping scripts</option><option value="3">Ongoing support</option><option value="4">Expedited service</option><option value="5">Immediate service</option></select></label>
+<label id="quantity"><span>Estimated hours</span><input id="hours" type="number" min="1" step="1" value="4" required></label>
+<output for="kind hours" aria-live="polite"></output><p id="explain"></p><a class="btn" href="/contact/">Request a quote <svg aria-hidden="true" class="ico arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a></aside></div>
+<div class="rewards"><h2>Customer rewards</h2><p><b>Refer a friend.</b> Get 10% off your next statement of work, up to $100.</p><p><b>Complete ten statements of work in a calendar year.</b> Receive one free statement of work worth up to $500. This reward is available once per calendar year.</p></div></section>
+</main>
+<section class="call"><div class="wrap row"><div><h2>Which task eats up your week?</h2><p>Walk us through it in a free 30-minute audit.</p></div><a class="btn" href="/contact/">Request a free audit <svg aria-hidden="true" class="ico arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a></div></section><footer><div class="wrap"><div class="row"><a href="/" class="brand" aria-label="Integral Data Systems home"><img src="/assets/ids.webp" width="76" height="76" alt="IDS"><span>Integral Data Systems</span></a><div class="footlinks"><a href="/services/">Services</a><a href="/portfolio/">Portfolio</a><a href="/pricing/">Pricing</a><a href="/faq/">FAQ</a><a href="/contact/">Contact</a></div></div>
+<div class="row fine"><span>© 2026 Integral Data Systems LLC</span><span>South Carolina · Serving clients nationwide</span><a href="mailto:inquiries@integraldata.info">inquiries@integraldata.info</a></div></div></footer>
 </body>
 </html>

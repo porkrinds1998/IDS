@@ -1,152 +1,52 @@
-
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="en-US">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>Contact Us - IDS</title>
-  <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet"/>
-  <script defer>
-    function toggleMenu() {
-      document.getElementById('menu').classList.toggle('hidden');
-    }
-  </script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Contact &amp; Free Data Process Audit | Integral Data Systems</title>
+<meta name="description" content="Request a free 30-minute review of your reporting process or a quote from Integral Data Systems. Based in South Carolina and serving the U.S.">
+<link rel="canonical" href="https://integraldata.info/contact/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Integral Data Systems">
+<meta property="og:title" content="Contact &amp; Free Data Process Audit | Integral Data Systems">
+<meta property="og:description" content="Request a free 30-minute review of your reporting process or a quote from Integral Data Systems. Based in South Carolina and serving the U.S.">
+<meta property="og:url" content="https://integraldata.info/contact/">
+<meta property="og:image" content="https://integraldata.info/logo.png">
+<meta property="og:image:alt" content="Integral Data Systems logo">
+<link rel="icon" href="/favicon.ico">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="preload" href="/assets/700Bold.woff" as="font" type="font/woff" crossorigin>
+<link rel="stylesheet" href="/assets/site.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://integraldata.info/#organization", "name": "Integral Data Systems", "legalName": "Integral Data Systems LLC", "url": "https://integraldata.info/", "email": "inquiries@integraldata.info", "logo": "https://integraldata.info/logo.png", "areaServed": ["United States", "South Carolina"]}, {"@type": "WebSite", "@id": "https://integraldata.info/#website", "name": "Integral Data Systems", "url": "https://integraldata.info/", "publisher": {"@id": "https://integraldata.info/#organization"}}, {"@type": "WebPage", "url": "https://integraldata.info/contact/", "name": "Contact & Free Data Process Audit | Integral Data Systems", "description": "Request a free 30-minute review of your reporting process or a quote from Integral Data Systems. Based in South Carolina and serving the U.S.", "isPartOf": {"@id": "https://integraldata.info/#website"}}]}</script>
+<script defer src="/assets/site.js"></script>
 </head>
-<body class="bg-gray-100 text-gray-800 flex flex-col min-h-screen">
-
-  <!-- Header -->
-  <header class="fixed inset-x-0 top-0 bg-white shadow z-50">
-    <div class="max-w-6xl mx-auto flex items-center justify-between px-4 py-4">
-      <a href="https://integraldata.info/" class="flex items-center space-x-3">
-        <img src="logo.png" alt="Logo" class="h-12 w-auto">
-        <span class="text-2xl font-bold text-blue-900">Integral Data Systems</span>
-      </a>
-      
-    <!-- Desktop-only burger -->
-    <button class="block md:hidden text-blue-900" onclick="toggleMenu()">
-      <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-              d="M4 6h16M4 12h16M4 18h16"/>
-      </svg>
-    </button>
-      
-      <nav class="hidden md:flex space-x-6">
-        <a href="https://integraldata.info/services/"     class="text-blue-700 hover:underline">Services</a>
-        <a href="https://integraldata.info/testimonials/" class="text-blue-700 hover:underline">Testimonials</a>
-        <a href="https://integraldata.info/portfolio/"    class="text-blue-700 hover:underline">Portfolio</a>
-        <a href="https://integraldata.info/pricing/"      class="text-blue-700 hover:underline">Pricing</a>
-        <a href="https://integraldata.info/faq/"          class="text-blue-700 hover:underline">FAQ</a>
-        <a href="https://integraldata.info/contact/"      class="text-blue-700 hover:underline">Contact</a>
-      </nav>
-    </div>
-
-    <nav id="menu" class="hidden md:hidden absolute top-full left-0 w-full bg-white shadow-md">
-      <div class="flex flex-col px-4 py-2 space-y-2">
-        <a href="https://integraldata.info/services/"     class="block text-blue-700 hover:bg-blue-50 rounded px-3 py-2">Services</a>
-        <a href="https://integraldata.info/testimonials/" class="block text-blue-700 hover:bg-blue-50 rounded px-3 py-2">Testimonials</a>
-        <a href="https://integraldata.info/portfolio/"    class="block text-blue-700 hover:bg-blue-50 rounded px-3 py-2">Portfolio</a>
-        <a href="https://integraldata.info/pricing/"      class="block text-blue-700 hover:bg-blue-50 rounded px-3 py-2">Pricing</a>
-        <a href="https://integraldata.info/faq/"          class="block text-blue-700 hover:bg-blue-50 rounded px-3 py-2">FAQ</a>
-        <a href="https://integraldata.info/contact/"      class="block text-blue-700 hover:bg-blue-50 rounded px-3 py-2">Contact</a>
-      </div>
-    </nav>
-    
-  </header>
-
-  <!-- Main Content -->
-  <main class="flex-grow pt-28 px-4 pb-16 max-w-3xl mx-auto">
-    <h1 class="text-3xl font-bold text-center text-blue-800 mb-8">Contact Us</h1>
-
-    <form action="https://formspree.io/f/mldnjqzn" method="POST" class="bg-white shadow rounded-lg p-6 space-y-6">
-
-      <!-- Row 1: First Name, Last Name, State/Region -->
-      <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
-        <div>
-          <label for="firstName" class="block text-sm font-medium text-gray-700">First Name <span class="text-blue-600">*</span> </label>
-          <input
-            type="text"
-            name="firstName"
-            id="firstName"
-            required
-            class="mt-1 block w-full border border-gray-300 rounded-md px-3 py-2 focus:outline-none focus:ring-blue-500 focus:border-blue-500"
-          />
-        </div>
-        <div>
-          <label for="lastName" class="block text-sm font-medium text-gray-700">Last Name <span class="text-blue-600">*</span> </label>
-          <input
-            type="text"
-            name="lastName"
-            id="lastName"
-            required
-            class="mt-1 block w-full border border-gray-300 rounded-md px-3 py-2 focus:outline-none focus:ring-blue-500 focus:border-blue-500"
-          />
-        </div>
-        <div>
-          <label for="region" class="block text-sm font-medium text-gray-700">State / Region</label>
-          <input
-            type="text"
-            name="region"
-            id="region"
-            placeholder="e.g. California, Ontario"
-            class="mt-1 block w-full border border-gray-300 rounded-md px-3 py-2 focus:outline-none focus:ring-blue-500 focus:border-blue-500"
-          />
-        </div>
-      </div>
-
-      <!-- Row 2: Business Email, Business Name -->
-      <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
-        <div>
-          <label for="businessEmail" class="block text-sm font-medium text-gray-700">Business Email <span class="text-blue-600">*</span> </label>
-          <input
-            type="email"
-            name="businessEmail"
-            id="businessEmail"
-            required
-            class="mt-1 block w-full border border-gray-300 rounded-md px-3 py-2 focus:outline-none focus:ring-blue-500 focus:border-blue-500"
-          />
-        </div>
-        <div>
-          <label for="businessName" class="block text-sm font-medium text-gray-700">Business Name <span class="text-blue-600">*</span> </label>
-          <input
-            type="text"
-            name="businessName"
-            id="businessName"
-            required
-            class="mt-1 block w-full border border-gray-300 rounded-md px-3 py-2 focus:outline-none focus:ring-blue-500 focus:border-blue-500"
-          />
-        </div>
-      </div>
-
-      <!-- Message Box -->
-      <div>
-        <label for="message" class="block text-sm font-medium text-gray-700">Your Message <span class="text-blue-600">*</span> </label>
-        <textarea
-          name="message"
-          id="message"
-          rows="5"
-          required
-          class="mt-1 block w-full border border-gray-300 rounded-md px-3 py-2 focus:outline-none focus:ring-blue-500 focus:border-blue-500"
-        ></textarea>
-      </div>
-
-      <!-- Submit Button -->
-      <div class="text-right">
-        <button
-          type="submit"
-          class="bg-blue-600 hover:bg-blue-700 text-white font-semibold px-6 py-2 rounded-md transition"
-        >
-          Send Message
-        </button>
-      </div>
-    </form>
-  </main>
-
-  <footer class="text-center mt-12">
-    <h2 class="text-2xl font-semibold">📞 Let's Talk</h2>
-    <p>Book a free 30-minute audit of your data process. No strings attached.</p>
-    <p>Email: <a href="mailto:inquiries@integraldata.info" class="text-blue-600">inquiries@integraldata.info</a></p>
-    <p class="text-gray-600">&copy; 2025 Integral Data Systems LLC</p><br>
-
-  </footer> 
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header><div class="wrap top"><a href="/" class="brand" aria-label="Integral Data Systems home"><img src="/assets/ids.webp" width="76" height="76" alt="IDS"><span>Integral Data Systems</span></a>
+<nav aria-label="Main" id="nav"><div class="dropdown"><a href="/services/">Services</a><button type="button" aria-expanded="false" aria-controls="sub" aria-label="Service links"><svg aria-hidden="true" class="ico down" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></button><div id="sub" hidden><a href="/services/pdf-data-extraction/">PDF data extraction</a><a href="/services/business-process-automation/">Business process automation</a><a href="/services/reporting-dashboards/">Reporting &amp; dashboards</a><a href="/services/altair-monarch/">Altair Monarch &amp; MDPS</a><a href="/services/salesforce/">Salesforce administration &amp; development</a><a href="/services/excel-vba/">Excel &amp; VBA development</a><a href="/services/web-scraping/">Web scraping &amp; data feeds</a></div></div><a href="/portfolio/">Portfolio</a><a href="/pricing/">Pricing</a><a href="/faq/">FAQ</a></nav>
+<div class="tools"><button id="find" aria-label="Search site" aria-haspopup="dialog" hidden><svg aria-hidden="true" class="ico search" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M18 10.5a7.5 7.5 0 1 1-15 0 7.5 7.5 0 0 1 15 0Zm-2.2 5.3 5.2 5.2"/></svg></button><a class="btn small" href="/contact/">Contact us <svg aria-hidden="true" class="ico out" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+<button id="menu" aria-label="Navigation" aria-expanded="false" aria-controls="nav" hidden><svg aria-hidden="true" class="ico menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M2 6h20M2 12h20M2 18h20"/></svg><svg aria-hidden="true" class="ico close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5l14 14M19 5 5 19"/></svg></button></div></div></header>
+<dialog aria-labelledby="search-label"><div class="row"><h2 id="search-label">Search the site</h2><button id="dismiss" aria-label="Close search"><svg aria-hidden="true" class="ico close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5l14 14M19 5 5 19"/></svg></button></div>
+<input type="search" id="query" aria-label="Search pages" placeholder="Try Excel, pricing, or invoices">
+<div id="results" aria-live="polite"></div></dialog>
+<main id="main">
+<section class="wrap section">
+<div class="contact"><div><p class="eyebrow">Contact us</p><h1>Tell us about your project.</h1><p class="lead">Request a free 30-minute audit or ask for a quote. We’ll follow up by email to arrange a time or discuss the details.</p><a href="mailto:inquiries@integraldata.info">inquiries@integraldata.info</a><p>South Carolina · Serving the U.S.</p></div>
+<form method="post" action="https://formspree.io/f/mldnjqzn">
+<div class="two"><label>First name<input name="firstName" autocomplete="given-name" required maxlength="80" pattern=".*\S.*"></label>
+<label>Last name<input name="lastName" autocomplete="family-name" required maxlength="80" pattern=".*\S.*"></label></div>
+<label>Business email<input name="businessEmail" autocomplete="email" type="email" required maxlength="254"></label>
+<div class="two"><label>Business name<input name="businessName" autocomplete="organization" required maxlength="150" pattern=".*\S.*"></label>
+<label>State or region (optional)<input name="region" autocomplete="address-level1" maxlength="100"></label></div>
+<label>What do you need?<select name="service"><option>Free 30-minute audit</option><option value="PDF data extraction" data-slug="pdf-data-extraction">PDF data extraction</option><option value="Business process automation" data-slug="business-process-automation">Business process automation</option><option value="Reporting &amp; dashboards" data-slug="reporting-dashboards">Reporting &amp; dashboards</option><option value="Altair Monarch &amp; MDPS" data-slug="altair-monarch">Altair Monarch &amp; MDPS</option><option value="Salesforce administration &amp; development" data-slug="salesforce">Salesforce administration &amp; development</option><option value="Excel &amp; VBA development" data-slug="excel-vba">Excel &amp; VBA development</option><option value="Web scraping &amp; data feeds" data-slug="web-scraping">Web scraping &amp; data feeds</option><option>Project quote</option><option>Ongoing support</option><option>Other</option></select></label>
+<label>Project details<textarea name="message" required minlength="10" maxlength="4000" rows="5" placeholder="What do you do by hand today? What would you like to happen instead?" aria-describedby="hint"></textarea></label>
+<small id="hint">Please leave out personal records, passwords, and confidential data.</small>
+<input type="text" name="_gotcha" hidden tabindex="-1" autocomplete="off">
+<button type="submit" class="btn">Send request <svg aria-hidden="true" class="ico arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></button><p role="status" id="status"></p>
+</form></div></section>
+</main>
+<footer><div class="wrap"><div class="row"><a href="/" class="brand" aria-label="Integral Data Systems home"><img src="/assets/ids.webp" width="76" height="76" alt="IDS"><span>Integral Data Systems</span></a><div class="footlinks"><a href="/services/">Services</a><a href="/portfolio/">Portfolio</a><a href="/pricing/">Pricing</a><a href="/faq/">FAQ</a><a href="/contact/">Contact</a></div></div>
+<div class="row fine"><span>© 2026 Integral Data Systems LLC</span><span>South Carolina · Serving clients nationwide</span><a href="mailto:inquiries@integraldata.info">inquiries@integraldata.info</a></div></div></footer>
 </body>
 </html>

@@ -1,190 +1,49 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="en-US">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>Portfolio Projects – IDS</title>
-  <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet"/>
-  <script defer>
-    // Mobile menu toggle
-    function toggleMenu() {
-      document.getElementById('menu').classList.toggle('hidden');
-    }
-
-    // Open modal & (re)load media
-    function openModal(id) {
-      const modal = document.getElementById(id);
-
-      // always re-assign iframe src
-      modal.querySelectorAll('iframe').forEach(iframe => {
-        iframe.src = iframe.dataset.src;
-      });
-
-      // always re-assign video source and reload
-      modal.querySelectorAll('video').forEach(video => {
-        const srcEl = video.querySelector('source');
-        srcEl.src = srcEl.dataset.src;
-        video.load();
-      });
-
-      modal.classList.remove('hidden');
-    }
-
-    // Close modal & unload media
-    function closeModal(id) {
-      const modal = document.getElementById(id);
-
-      // unload iframes
-      modal.querySelectorAll('iframe').forEach(iframe => {
-        iframe.src = '';
-      });
-
-      // pause & unload videos
-      modal.querySelectorAll('video').forEach(video => {
-        video.pause();
-        video.currentTime = 0;
-        const srcEl = video.querySelector('source');
-        srcEl.src = '';
-        video.load();
-      });
-
-      modal.classList.add('hidden');
-    }
-  </script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PDF to Sales Report Demo | Integral Data Systems</title>
+<meta name="description" content="Watch a PDF extraction workflow turn monthly shipping records into sales by composer, region, and month.">
+<link rel="canonical" href="https://integraldata.info/portfolio/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Integral Data Systems">
+<meta property="og:title" content="PDF to Sales Report Demo | Integral Data Systems">
+<meta property="og:description" content="Watch a PDF extraction workflow turn monthly shipping records into sales by composer, region, and month.">
+<meta property="og:url" content="https://integraldata.info/portfolio/">
+<meta property="og:image" content="https://integraldata.info/logo.png">
+<meta property="og:image:alt" content="Integral Data Systems logo">
+<link rel="icon" href="/favicon.ico">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="preload" href="/assets/700Bold.woff" as="font" type="font/woff" crossorigin>
+<link rel="stylesheet" href="/assets/site.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://integraldata.info/#organization", "name": "Integral Data Systems", "legalName": "Integral Data Systems LLC", "url": "https://integraldata.info/", "email": "inquiries@integraldata.info", "logo": "https://integraldata.info/logo.png", "areaServed": ["United States", "South Carolina"]}, {"@type": "WebSite", "@id": "https://integraldata.info/#website", "name": "Integral Data Systems", "url": "https://integraldata.info/", "publisher": {"@id": "https://integraldata.info/#organization"}}, {"@type": "WebPage", "url": "https://integraldata.info/portfolio/", "name": "PDF to Sales Report Demo | Integral Data Systems", "description": "Watch a PDF extraction workflow turn monthly shipping records into sales by composer, region, and month.", "isPartOf": {"@id": "https://integraldata.info/#website"}}]}</script>
+<script defer src="/assets/site.js"></script>
 </head>
-<body class="bg-gray-100 text-gray-800 flex flex-col min-h-screen">
-
-  <!-- Header -->
-  <header class="fixed inset-x-0 top-0 bg-white shadow z-50">
-    <div class="max-w-6xl mx-auto flex items-center justify-between px-4 py-4">
-      <a href="https://integraldata.info/" class="flex items-center space-x-3">
-        <img src="logo.png" alt="IDS Logo" class="h-12 w-auto"/>
-        <span class="text-2xl font-bold text-blue-900">Integral Data Systems</span>
-      </a>
-      <button class="block md:hidden text-blue-900" onclick="toggleMenu()" aria-label="Toggle menu">
-        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                d="M4 6h16M4 12h16M4 18h16"/>
-        </svg>
-      </button>
-      <nav class="hidden md:flex space-x-6">
-        <a href="https://integraldata.info/services/"     class="text-blue-700 hover:underline">Services</a>
-        <a href="https://integraldata.info/testimonials/" class="text-blue-700 hover:underline">Testimonials</a>
-        <a href="https://integraldata.info/portfolio/"    class="text-blue-700 hover:underline">Portfolio</a>
-        <a href="https://integraldata.info/pricing/"      class="text-blue-700 hover:underline">Pricing</a>
-        <a href="https://integraldata.info/faq/"          class="text-blue-700 hover:underline">FAQ</a>
-        <a href="https://integraldata.info/contact/"      class="text-blue-700 hover:underline">Contact</a>
-      </nav>
-    </div>
-    <nav id="menu" class="hidden md:hidden absolute top-full left-0 w-full bg-white shadow-md">
-      <div class="flex flex-col px-4 py-2 space-y-2">
-        <a href="https://integraldata.info/services/"     class="block text-blue-700 hover:bg-blue-50 rounded px-3 py-2">Services</a>
-        <a href="https://integraldata.info/testimonials/" class="block text-blue-700 hover:bg-blue-50 rounded px-3 py-2">Testimonials</a>
-        <a href="https://integraldata.info/portfolio/"    class="block text-blue-700 hover:bg-blue-50 rounded px-3 py-2">Portfolio</a>
-        <a href="https://integraldata.info/pricing/"      class="block text-blue-700 hover:bg-blue-50 rounded px-3 py-2">Pricing</a>
-        <a href="https://integraldata.info/faq/"          class="block text-blue-700 hover:bg-blue-50 rounded px-3 py-2">FAQ</a>
-        <a href="https://integraldata.info/contact/"      class="block text-blue-700 hover:bg-blue-50 rounded px-3 py-2">Contact</a>
-      </div>
-    </nav>
-  </header>
-
-  <!-- Main Content -->
-  <main class="flex-grow pt-28 px-4 pb-16 max-w-6xl mx-auto space-y-16">
-    <h1 class="text-3xl sm:text-4xl font-bold text-center text-blue-800">Portfolio Projects</h1>
-
-    <!-- Project 1 -->
-    <section class="flex flex-col md:flex-row items-center gap-8">
-      <div class="w-full md:w-1/2 bg-gray-100 rounded-lg overflow-hidden">
-        <img src="multiPDF.png" alt="PDF Workflow Demo"
-             class="w-full h-64 sm:h-80 lg:h-96 object-cover"/>
-      </div>
-      <div class="w-full md:w-1/2 flex flex-col justify-center">
-        <h2 class="text-2xl font-semibold mb-2">Project 1: Automation Demo</h2>
-        <p class="text-gray-600 mb-4">
-          A deep dive into automating multi-vendor PDF workflows and real-time reporting.
-        </p>
-        <button onclick="openModal('modal1')"
-                class="self-start bg-blue-600 hover:bg-blue-700 text-white px-4 py-2 rounded">
-          View Case Study
-        </button>
-      </div>
-    </section>
-
-    <h2 class="text-3xl sm:text-4xl font-bold text-center text-blue-800">
-      Come Back For More!
-    </h2>
-  </main>
-
-  <!-- Modal 1 -->
-  <div id="modal1" class="hidden fixed inset-0 bg-black bg-opacity-50 z-50 flex items-center justify-center p-4"
-       role="dialog" aria-modal="true" aria-labelledby="modal1-title">
-    <div class="bg-white rounded-lg overflow-auto max-h-full w-full sm:w-3/4 lg:w-1/2 p-6 relative">
-      <button onclick="closeModal('modal1')"
-              class="absolute top-4 right-4 text-gray-500 hover:text-gray-700 text-2xl"
-              aria-label="Close modal">&times;</button>
-      <h3 id="modal1-title" class="text-xl font-bold mb-4">
-        Case Study 1: Setup &amp; Solution
-      </h3>
-      <p class="mb-4">
-        Our customer is a distributor of classical music media. On the first of each month, a central distribution center receives several PDF reports of the previous month's shipping. Each PDF report contains the customer name, location, and inventory ordered. The inventory includes standard information such as descriptions, quantities, unit costs, and total costs. A regional executive would like to distill these reports from all customers for January-April to identify the most popular composers.
-      </p>
-
-      <!-- Responsive 16:9 video -->
-      <div class="mb-6 w-full sm:w-3/4 lg:w-1/2 max-w-3xl mx-auto relative"
-           style="padding-top:56.25%;">
-        <video controls muted loop
-               class="absolute inset-0 w-full h-full object-cover rounded-lg shadow-lg"
-               preload="none" data-src="PortfolioProject1.mp4">
-          <source data-src="PortfolioProject1.mp4" type="video/mp4" />
-          Your browser doesn’t support HTML5 video.
-        </video>
-      </div>
-
-      <p class="mb-4">
-        Using in-house solutions provided by IDS, we were able to deliver an automated report that showcases a high level summary
-      of the following:
-      </p>
-      <ul class="list-disc list-outside pl-6 space-y-1 text-gray-800 mb-6">
-          <li>Composers Ranked by Total Sales [$] - Overall</li>
-          <li>Composers Ranked by Total Sales [$] - January</li>
-          <li>Composers Ranked by Total Sales [$] - February</li>
-          <li>Composers Ranked by Total Sales [$] - March</li>
-          <li>Composers Ranked by Total Sales [$] - April</li>
-          <li>Composers Ranked by Total Volume of Sales [Quantity] - Overall</li>
-          <li>Top Composers by Region - Total Sales [$]</li>
-      </ul>
-      <button onclick="closeModal('modal1')"
-              class="bg-blue-600 hover:bg-blue-700 text-white px-4 py-2 rounded">
-        Close
-      </button>
-    </div>
-  </div>
-
-  <!-- Footer -->
-  <footer class="bg-white border-t py-6 mt-auto">
-    <div class="max-w-6xl mx-auto px-4 grid grid-cols-3 items-center">
-      <!-- Left: Copyright -->
-      <div class="text-gray-600">&copy; 2025 Integral Data Systems LLC</div>
-      <!-- Center: Contact Us -->
-      <div class="text-center">
-        <a href="https://integraldata.info/contact/"
-           class="bg-blue-600 hover:bg-blue-700 text-white px-5 py-2 rounded">
-          Contact Us
-        </a>
-      </div>
-      <!-- Right: Mail icon, right-aligned -->
-      <div class="flex justify-end">
-        <a href="mailto:inquiries@integraldata.info"
-           class="flex w-8 h-8 bg-gray-400 hover:bg-blue-600 rounded-full items-center justify-center transition-colors">
-          <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5 text-white"
-               fill="none" stroke="currentColor" viewBox="0 0 24 24">
-            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                  d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8m-18 8h18V8H3v8z"/>
-          </svg>
-        </a>
-      </div>
-    </div>
-  </footer>
-  
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header><div class="wrap top"><a href="/" class="brand" aria-label="Integral Data Systems home"><img src="/assets/ids.webp" width="76" height="76" alt="IDS"><span>Integral Data Systems</span></a>
+<nav aria-label="Main" id="nav"><div class="dropdown"><a href="/services/">Services</a><button type="button" aria-expanded="false" aria-controls="sub" aria-label="Service links"><svg aria-hidden="true" class="ico down" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></button><div id="sub" hidden><a href="/services/pdf-data-extraction/">PDF data extraction</a><a href="/services/business-process-automation/">Business process automation</a><a href="/services/reporting-dashboards/">Reporting &amp; dashboards</a><a href="/services/altair-monarch/">Altair Monarch &amp; MDPS</a><a href="/services/salesforce/">Salesforce administration &amp; development</a><a href="/services/excel-vba/">Excel &amp; VBA development</a><a href="/services/web-scraping/">Web scraping &amp; data feeds</a></div></div><a aria-current="page" href="/portfolio/">Portfolio</a><a href="/pricing/">Pricing</a><a href="/faq/">FAQ</a></nav>
+<div class="tools"><button id="find" aria-label="Search site" aria-haspopup="dialog" hidden><svg aria-hidden="true" class="ico search" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M18 10.5a7.5 7.5 0 1 1-15 0 7.5 7.5 0 0 1 15 0Zm-2.2 5.3 5.2 5.2"/></svg></button><a class="btn small" href="/contact/">Contact us <svg aria-hidden="true" class="ico out" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+<button id="menu" aria-label="Navigation" aria-expanded="false" aria-controls="nav" hidden><svg aria-hidden="true" class="ico menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M2 6h20M2 12h20M2 18h20"/></svg><svg aria-hidden="true" class="ico close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5l14 14M19 5 5 19"/></svg></button></div></div></header>
+<dialog aria-labelledby="search-label"><div class="row"><h2 id="search-label">Search the site</h2><button id="dismiss" aria-label="Close search"><svg aria-hidden="true" class="ico close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5l14 14M19 5 5 19"/></svg></button></div>
+<input type="search" id="query" aria-label="Search pages" placeholder="Try Excel, pricing, or invoices">
+<div id="results" aria-live="polite"></div></dialog>
+<main id="main">
+<section class="intro"><div class="wrap"><h1>From PDF to sales report</h1><p>A classical music distributor wants to know which composers sell best. The answer depends on whether you count dollars or units.</p></div></section><section class="wrap section"><div class="pair"><div><h2>Four months of shipping reports</h2><p>Each PDF lists a customer, location, product descriptions, quantities, unit prices, and totals. To compare January through April, we need one row per item across every shipment.</p><p>In this scaled-down example, Bach appears on two shipments. The report combines both lines before ranking sales.</p><a class="more" href="#demo">Watch the full workflow <svg aria-hidden="true" class="ico down" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></a></div>
+<div class="sample">
+ <div class="row"><b>Shipping report</b><small>Sample data</small></div>
+ <div class="tabs" role="group" aria-label="Report view" hidden><button aria-pressed="true" data-mode="0">Source PDF</button><button aria-pressed="false" data-mode="1">Extracted rows</button><button aria-pressed="false" data-mode="2">Sales totals</button></div>
+ <div class="output" aria-live="polite">
+ <div class="paper"><b>Shipment 1042 &nbsp; / &nbsp; January</b><p>Charleston, SC</p><hr>Bach &nbsp;·&nbsp; 8 units at $15<br>Mozart &nbsp;·&nbsp; 5 units at $20<hr><b>Shipment 1043 &nbsp; / &nbsp; February</b><p>Charlotte, NC</p><hr>Bach &nbsp;·&nbsp; 4 units at $15</div>
+ <div hidden><table><thead><tr><th>Order</th><th>Composer</th><th>Units</th><th>Sales</th></tr></thead><tbody><tr><td>1042</td><td>Bach</td><td>8</td><td>$120</td></tr><tr><td>1042</td><td>Mozart</td><td>5</td><td>$100</td></tr><tr><td>1043</td><td>Bach</td><td>4</td><td>$60</td></tr></tbody></table></div>
+ <div hidden><div class="row">Bach <b>$180</b></div><div class="bar"></div><div class="row">Mozart <b>$100</b></div><div class="bar short"></div><div class="row">Total sales <b>$280</b></div></div>
+ </div>
+</div></div></section><section class="tint" id="demo"><div class="wrap section film"><h2>Watch the automation demo</h2><p>Follow the original workflow from source reports through the finished summary.</p><video poster="/assets/report.svg" controls playsinline preload="none" aria-label="PDF extraction and sales reporting demonstration" aria-describedby="summary" src="/portfolio/PortfolioProject1.mp4"></video><p><a href="/portfolio/PortfolioProject1.mp4">Open the video directly (MP4, 15 MB)</a></p>
+<div id="summary" class="summary"><h3>Workflow summary</h3><p>The workflow extracts each shipment’s line items, associates them with the correct customer and month, and groups the records by composer. The final report ranks composers by total sales and quantity, breaks out revenue for each month, and identifies the top sellers in each region.</p></div></div></section>
+</main>
+<section class="call"><div class="wrap row"><div><h2>Which task eats up your week?</h2><p>Walk us through it in a free 30-minute audit.</p></div><a class="btn" href="/contact/">Request a free audit <svg aria-hidden="true" class="ico arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a></div></section><footer><div class="wrap"><div class="row"><a href="/" class="brand" aria-label="Integral Data Systems home"><img src="/assets/ids.webp" width="76" height="76" alt="IDS"><span>Integral Data Systems</span></a><div class="footlinks"><a href="/services/">Services</a><a href="/portfolio/">Portfolio</a><a href="/pricing/">Pricing</a><a href="/faq/">FAQ</a><a href="/contact/">Contact</a></div></div>
+<div class="row fine"><span>© 2026 Integral Data Systems LLC</span><span>South Carolina · Serving clients nationwide</span><a href="mailto:inquiries@integraldata.info">inquiries@integraldata.info</a></div></div></footer>
 </body>
 </html>
