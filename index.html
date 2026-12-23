@@ -1,303 +1,70 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="en-US">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Integral Data Systems - Home</title>
-  <link rel="icon" type="image/png" href="/favicon-96x96.png" sizes="96x96" />
-  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-  <link rel="icon" href="/favicon.ico" type="image/x-icon">
-  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
-  <link rel="shortcut icon" href="/favicon.ico" />
-  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
-  <link rel="manifest" href="/site.webmanifest" />
-  <link rel="manifest" href="/my-favicon/site.webmanifest" />
-  <meta name="description" content="Helping businesses automate, visualize, and leverage their data to make faster, informed decisions.">
-  <meta name="keywords" content="data consulting, data automation, dashboards, PDF extraction, web scraping">
-  <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
-  <script defer>
-    function toggleMenu() {
-      document.getElementById('menu').classList.toggle('hidden');
-    }
-    function toggleMenu() {
-      const menu = document.getElementById('menu');
-      menu.classList.toggle('hidden');
-    }    
-  </script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Data Automation &amp; Reporting | Integral Data Systems</title>
+<meta name="description" content="Integral Data Systems helps small and midsize businesses in South Carolina and across the U.S. automate PDF extraction, Excel reporting, and Salesforce workflows.">
+<link rel="canonical" href="https://integraldata.info/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Integral Data Systems">
+<meta property="og:title" content="Data Automation &amp; Reporting | Integral Data Systems">
+<meta property="og:description" content="Integral Data Systems helps small and midsize businesses in South Carolina and across the U.S. automate PDF extraction, Excel reporting, and Salesforce workflows.">
+<meta property="og:url" content="https://integraldata.info/">
+<meta property="og:image" content="https://integraldata.info/logo.png">
+<meta property="og:image:alt" content="Integral Data Systems logo">
+<link rel="icon" href="/favicon.ico">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="preload" href="/assets/700Bold.woff" as="font" type="font/woff" crossorigin>
+<link rel="stylesheet" href="/assets/site.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://integraldata.info/#organization", "name": "Integral Data Systems", "legalName": "Integral Data Systems LLC", "url": "https://integraldata.info/", "email": "inquiries@integraldata.info", "logo": "https://integraldata.info/logo.png", "areaServed": ["United States", "South Carolina"]}, {"@type": "WebSite", "@id": "https://integraldata.info/#website", "name": "Integral Data Systems", "url": "https://integraldata.info/", "publisher": {"@id": "https://integraldata.info/#organization"}}, {"@type": "WebPage", "url": "https://integraldata.info/", "name": "Data Automation & Reporting | Integral Data Systems", "description": "Integral Data Systems helps small and midsize businesses in South Carolina and across the U.S. automate PDF extraction, Excel reporting, and Salesforce workflows.", "isPartOf": {"@id": "https://integraldata.info/#website"}}]}</script>
+<script defer src="/assets/site.js"></script>
 </head>
-<body class="bg-gray-100 text-gray-800">
-  <style>    
-    header {
-        background-color: #F0F8FF;
-    }
-    .flip-card {
-      background-color: transparent;
-      width: 100%;
-      height: 200px;
-      perspective: 1000px;
-    }
-    .flip-card-inner {
-      position: relative;
-      width: 100%;
-      height: 100%;
-      text-align: center;
-      transition: transform 2s;
-      transform-style: preserve-3d;
-    }
-    .flip-card:hover .flip-card-inner {
-      transform: rotateY(180deg);
-    }
-    .flip-card-front {
-      font-size:250%;
-    }
-    .flip-card-front, .flip-card-back {
-      position: absolute;
-      width: 100%;
-      height: 100%;
-      backface-visibility: hidden;
-      display: flex;
-      justify-content: center;
-      align-items: center;
-      border-radius: 1rem;
-      padding: 1rem;
-      background-color: #1e3a8a;
-      color: white;
-    }
-    .flip-card-back {
-      transform: rotateY(180deg);
-      background-color: #3b82f6;
-      font-size:180%;
-    }
-  </style>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header><div class="wrap top"><a href="/" class="brand" aria-label="Integral Data Systems home"><img src="/assets/ids.webp" width="76" height="76" alt="IDS"><span>Integral Data Systems</span></a>
+<nav aria-label="Main" id="nav"><div class="dropdown"><a href="/services/">Services</a><button type="button" aria-expanded="false" aria-controls="sub" aria-label="Service links"><svg aria-hidden="true" class="ico down" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></button><div id="sub" hidden><a href="/services/pdf-data-extraction/">PDF data extraction</a><a href="/services/business-process-automation/">Business process automation</a><a href="/services/reporting-dashboards/">Reporting &amp; dashboards</a><a href="/services/altair-monarch/">Altair Monarch &amp; MDPS</a><a href="/services/salesforce/">Salesforce administration &amp; development</a><a href="/services/excel-vba/">Excel &amp; VBA development</a><a href="/services/web-scraping/">Web scraping &amp; data feeds</a></div></div><a href="/portfolio/">Portfolio</a><a href="/pricing/">Pricing</a><a href="/faq/">FAQ</a></nav>
+<div class="tools"><button id="find" aria-label="Search site" aria-haspopup="dialog" hidden><svg aria-hidden="true" class="ico search" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M18 10.5a7.5 7.5 0 1 1-15 0 7.5 7.5 0 0 1 15 0Zm-2.2 5.3 5.2 5.2"/></svg></button><a class="btn small" href="/contact/">Contact us <svg aria-hidden="true" class="ico out" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+<button id="menu" aria-label="Navigation" aria-expanded="false" aria-controls="nav" hidden><svg aria-hidden="true" class="ico menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M2 6h20M2 12h20M2 18h20"/></svg><svg aria-hidden="true" class="ico close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5l14 14M19 5 5 19"/></svg></button></div></div></header>
+<dialog aria-labelledby="search-label"><div class="row"><h2 id="search-label">Search the site</h2><button id="dismiss" aria-label="Close search"><svg aria-hidden="true" class="ico close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5l14 14M19 5 5 19"/></svg></button></div>
+<input type="search" id="query" aria-label="Search pages" placeholder="Try Excel, pricing, or invoices">
+<div id="results" aria-live="polite"></div></dialog>
+<main id="main">
 
-  <!-- Header -->
-  <header class="fixed inset-x-0 top-0 bg-white shadow z-50">
-    <div class="max-w-6xl mx-auto flex items-center justify-between px-4 py-4">
-      <a href="https://integraldata.info/" class="flex items-center space-x-3">
-        <img src="logo.png" alt="Logo" class="h-12 w-auto">
-        <span class="text-2xl font-bold text-blue-900">Integral Data Systems</span>
-      </a>
-      
-    <!-- Desktop-only burger -->
-    <button class="block md:hidden text-blue-900" onclick="toggleMenu()">
-      <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-              d="M4 6h16M4 12h16M4 18h16"/>
-      </svg>
-    </button>
-      
-      <nav class="hidden md:flex space-x-6">
-        <a href="https://integraldata.info/services/"     class="text-blue-700 hover:underline">Services</a>
-        <a href="https://integraldata.info/testimonials/" class="text-blue-700 hover:underline">Testimonials</a>
-        <a href="https://integraldata.info/portfolio/"    class="text-blue-700 hover:underline">Portfolio</a>
-        <a href="https://integraldata.info/pricing/"      class="text-blue-700 hover:underline">Pricing</a>
-        <a href="https://integraldata.info/faq/"          class="text-blue-700 hover:underline">FAQ</a>
-        <a href="https://integraldata.info/contact/"      class="text-blue-700 hover:underline">Contact</a>
-      </nav>
-    </div>
-
-    <nav id="menu" class="hidden md:hidden absolute top-full left-0 w-full bg-white shadow-md">
-      <div class="flex flex-col px-4 py-2 space-y-2">
-        <a href="https://integraldata.info/services/"     class="block text-blue-700 hover:bg-blue-50 rounded px-3 py-2">Services</a>
-        <a href="https://integraldata.info/testimonials/" class="block text-blue-700 hover:bg-blue-50 rounded px-3 py-2">Testimonials</a>
-        <a href="https://integraldata.info/portfolio/"    class="block text-blue-700 hover:bg-blue-50 rounded px-3 py-2">Portfolio</a>
-        <a href="https://integraldata.info/pricing/"      class="block text-blue-700 hover:bg-blue-50 rounded px-3 py-2">Pricing</a>
-        <a href="https://integraldata.info/faq/"          class="block text-blue-700 hover:bg-blue-50 rounded px-3 py-2">FAQ</a>
-        <a href="https://integraldata.info/contact/"      class="block text-blue-700 hover:bg-blue-50 rounded px-3 py-2">Contact</a>
-      </div>
-    </nav>
-    
-  </header>
-
-  <main class="mt-24 px-4 pb-16">
-    <section class="max-w-4xl mx-auto space-y-8">
-      <h1 class="text-4xl font-bold text-center text-blue-800">Welcome to Integral Data Systems</h1>
-      <p class="text-center text-lg">Helping businesses of any size automate, visualize, and leverage their data to make faster, informed decisions without costly software or a full-time analyst.</p>
-<br>
-    <section1>
-      <h2 class="text-5xl font-semibold text-center text-blue-800 mb-8">Services</h2>
-      <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
-        <div class="flip-card">
-          <div class="flip-card-inner">
-            <div class="flip-card-front">PDF &amp; Document Data Extraction</div>
-            <div class="flip-card-back">Extract and standardize data from PDFs, ideal for invoices and statements.</div>
-          </div>
-        </div>
-        <div class="flip-card">
-          <div class="flip-card-inner">
-            <div class="flip-card-front">Altair Monarch / MDPS Expert</div>
-            <div class="flip-card-back">Build robust, repeatable workflows with Altair Monarch / Data Prep Studio.</div>
-          </div>
-        </div>
-        <div class="flip-card">
-          <div class="flip-card-inner">
-            <div class="flip-card-front">Automated Reporting &amp; Dashboards</div>
-            <div class="flip-card-back">Deliver executive dashboards and reports powered by real-time data.</div>
-          </div>
-        </div>
-        <div class="flip-card">
-          <div class="flip-card-inner">
-            <div class="flip-card-front">Web Scraping &amp; Data Feeds</div>
-            <div class="flip-card-back">Collect data from public websites and APIs for live insights and updates.</div>
-          </div>
-        </div>
-      </div>
-    </section1>
-    <br>
-    <br>
-    <!--section2>
-      <a href="portfolio.html" class="text-2x1 font-semibold mb-4">📁 Portfolio Projects</a>
-      <div class="space-y-6">
-        <div>
-          <h3 class="text-xl font-semibold">Automated Financial Statement Cleanup</h3>
-          <p><strong>Tools:</strong> Altair Monarch, Excel</p>
-          <p><strong>Challenge:</strong> Monthly financial PDFs from 5 vendors with inconsistent formats.</p>
-          <p><strong>Solution:</strong> Built a Monarch workflow to trap and clean data, output to Excel and Power BI.</p>
-          <p><strong>Outcome:</strong> Saved 8 hours/month and reduced errors, saving over $6,000 annually.</p>
-        </div>
-
-        <div>
-          <h3 class="text-xl font-semibold">Competitor Price Monitoring Script</h3>
-          <p><strong>Tools:</strong> Python, BeautifulSoup, Power BI</p>
-          <p><strong>Challenge:</strong> Track competitor pricing for 30 products across 3 e-commerce sites.</p>
-          <p><strong>Solution:</strong> Web scraper feeding CSVs into Power BI dashboard with alerting.</p>
-          <p><strong>Outcome:</strong> Improved price competitiveness by 40%.</p>
-        </div>
-      </div>
-    </section2-->
-
-    <section class="py-12">
-      <div class="max-w-6xl mx-auto px-4 space-y-8">
-        <div class="text-center mb-8">
-          <h2 class="text-3xl font-bold">Why Choose Integral Data Systems?</h2>
-          <p class="text-gray-600">There’s so many reasons but here’s some of them…</p>
-        </div>
-        <!-- Row 1: three tiles -->
-        <section class="py-12">
-          <div class="max-w-6xl mx-auto px-4 space-y-12">
-            <!-- Row 1: 3 tiles -->
-            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
-              <!-- Tile 1 -->
-              <a href="https://integraldata.info/portfolio/"
-                 class="group block bg-white border rounded-lg shadow hover:shadow-lg transform hover:-translate-y-2 transition overflow-hidden">
-                <!-- image container: fixed aspect, crops to fill -->
-                <div class="h-40 sm:h-48 w-full overflow-hidden">
-                  <img src="Images/portfolio.png" alt="Proven Portfolio"
-                       class="w-full h-full object-cover" />
-                </div>
-                <div class="p-4">
-                  <h3 class="font-semibold text-gray-900 group-hover:text-blue-600 transition">
-                    Proven Portfolio
-                  </h3>
-                  <p class="mt-2 text-sm text-gray-600">
-                    View a selection of case studies IDS has performed, proving we are the experts.
-                  </p>
-                </div>
-              </a>
-
-              <!-- Tile 2 -->
-              <a href="https://integraldata.info/services/"
-                 class="group block bg-white border rounded-lg shadow hover:shadow-lg transform hover:-translate-y-2 transition overflow-hidden">
-                <div class="h-40 sm:h-48 w-full overflow-hidden">
-                  <img src="Images/software.png" alt="Software Specialization"
-                       class="w-full h-full object-cover" />
-                </div>
-                <div class="p-4">
-                  <h3 class="font-semibold text-gray-900 group-hover:text-blue-600 transition">
-                    Software Specialization
-                  </h3>
-                  <p class="mt-2 text-sm text-gray-600">
-                    IDS offers expertise and solutions across a wide range of applications and technologies.
-                  </p>
-                </div>
-              </a>
-
-              <!-- Tile 3 -->
-              <a href="https://integraldata.info/pricing/"
-                 class="group block bg-white border rounded-lg shadow hover:shadow-lg transform hover:-translate-y-2 transition overflow-hidden">
-                <div class="h-40 sm:h-48 w-full overflow-hidden">
-                  <img src="Images/clearPrice.png" alt="Transparent Pricing"
-                       class="w-full h-full object-cover" />
-                </div>
-                <div class="p-4">
-                  <h3 class="font-semibold text-gray-900 group-hover:text-blue-600 transition">
-                    Transparent Pricing
-                  </h3>
-                  <p class="mt-2 text-sm text-gray-600">
-                    With IDS, there are never any hidden fees or surprise add-ons.
-                  </p>
-                </div>
-              </a>
-            </div>
-
-            <!-- Row 2: 2 tiles -->
-            <div class="grid grid-cols-1 sm:grid-cols-2 gap-8">
-              <!-- Tile 4 -->
-              <a href="https://integraldata.info/faq/"
-                 class="group block bg-white border rounded-lg shadow hover:shadow-lg transform hover:-translate-y-2 transition overflow-hidden">
-                <div class="h-40 sm:h-48 w-full overflow-hidden">
-                  <img src="Images/support.png" alt="Dedicated Support Team"
-                       class="w-full h-full object-cover" />
-                </div>
-                <div class="p-4">
-                  <h3 class="font-semibold text-gray-900 group-hover:text-blue-600 transition">
-                    Dedicated Support Team
-                  </h3>
-                  <p class="mt-2 text-sm text-gray-600">
-                    IDS offers first-class support on project deployments, software training, and more.
-                  </p>
-                </div>
-              </a>
-
-              <!-- Tile 5 -->
-              <a href="https://integraldata.info/contact/"
-                 class="group block bg-white border rounded-lg shadow hover:shadow-lg transform hover:-translate-y-2 transition overflow-hidden">
-                <div class="h-40 sm:h-48 w-full overflow-hidden">
-                  <img src="Images/tellMeMore.png" alt="Tell Me More"
-                       class="w-full h-full object-cover" />
-                </div>
-                <div class="p-4">
-                  <h3 class="font-semibold text-gray-900 group-hover:text-blue-600 transition">
-                    Tell Me More
-                  </h3>
-                  <p class="mt-2 text-sm text-gray-600">
-                    Want to learn more about how IDS can help you? Click here.
-                  </p>
-                </div>
-              </a>
-            </div>
-          </div>
-        </section>
-      </div>
-    </section>
-    </section>
-  </main>
-
-  <!-- Footer (unchanged) -->
-  <footer class="bg-white border-t py-6 mt-auto">
-    <div class="max-w-6xl mx-auto px-4 grid grid-cols-3 items-center">
-      <!-- Left: Copyright -->
-      <div class="text-gray-600">&copy; 2025 Integral Data Systems LLC</div>
-      <!-- Center: Contact Us -->
-      <div class="text-center">
-        <a href="https://integraldata.info/contact/"
-           class="bg-blue-600 hover:bg-blue-700 text-white px-5 py-2 rounded">
-          Contact Us
-        </a>
-      </div>
-      <!-- Right: Mail icon, right-aligned -->
-      <div class="flex justify-end">
-        <a href="mailto:inquiries@integraldata.info"
-           class="flex w-8 h-8 bg-gray-400 hover:bg-blue-600 rounded-full items-center justify-center transition-colors">
-          <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5 text-white"
-               fill="none" stroke="currentColor" viewBox="0 0 24 24">
-            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                  d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8m-18 8h18V8H3v8z"/>
-          </svg>
-        </a>
-      </div>
-    </div>
-  </footer>
-
+<section class="hero">
+ <canvas id="terrain" aria-hidden="true"></canvas>
+ <div class="wrap">
+  <div class="copy">
+   <p class="eyebrow">Data automation &amp; reporting</p>
+   <h1>Reporting without<br><em>the busywork.</em></h1>
+   <p class="lead">We help small teams turn PDFs, spreadsheets, and Salesforce records into reports they can run in a few clicks.</p>
+   <div class="actions"><a class="btn" href="/contact/">Request a free audit <svg aria-hidden="true" class="ico arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a><a class="watch" href="/portfolio/#demo"><svg aria-hidden="true" class="ico play" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12a10 10 0 1 1-20 0 10 10 0 1 1 20 0ZM10 8l6 4-6 4Z"/></svg>Watch demo</a></div>
+  </div>
+  <button id="motion" aria-label="Pause animation" hidden><svg aria-hidden="true" class="ico pause" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5v14m6-14v14"/></svg><svg aria-hidden="true" class="ico start" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M7 4l12 8-12 8Z"/></svg></button>
+ </div>
+</section>
+<section class="wrap section"><div class="row heading"><h2>Our services</h2><a class="more" href="/services/">View all services <svg aria-hidden="true" class="ico arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a></div>
+<div class="cards"><a class="service" href="/services/pdf-data-extraction/">
+  <svg aria-hidden="true" class="ico pdf" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2H5a1 1 0 0 0-1 1v18a1 1 0 0 0 1 1h7M13 2l6 6h-6V2ZM19 8v4M8 12h6m-6 4h3m3 2h8m-3-3 3 3-3 3"/></svg><svg aria-hidden="true" class="ico out" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg><h3>PDF data extraction</h3><p>Pull line items from invoices, statements, and shipping reports into a spreadsheet.</p>
+</a><a class="service" href="/services/business-process-automation/">
+  <svg aria-hidden="true" class="ico auto" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8a9.5 9.5 0 0 1 16-2l2 2m0-5v5h-5M21 16a9.5 9.5 0 0 1-16 2l-2-2m0 5v-5h5m2-4 1.5 1.5L15 10"/></svg><svg aria-hidden="true" class="ico out" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg><h3>Business process automation</h3><p>Automate recurring handoffs, from receiving a file to sending a report for review.</p>
+</a><a class="service" href="/services/reporting-dashboards/">
+  <svg aria-hidden="true" class="ico report" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21V11h4v10zm7 0V3h4v18zm7 0V7h4v14z"/></svg><svg aria-hidden="true" class="ico out" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg><h3>Reporting &amp; dashboards</h3><p>Build Excel and Power BI reports that show what changed and where to look next.</p>
+</a></div></section>
+<section class="tint"><div class="wrap section pair"><div><p class="eyebrow">Project spotlight</p><h2>From shipping slips to sales by composer</h2><p>A music distributor needs four months of sales figures. The only source is a stack of shipping reports. Follow three sample line items from the original PDF to the final totals.</p><a class="more" href="/portfolio/">Explore the project <svg aria-hidden="true" class="ico arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a></div>
+<div class="sample">
+ <div class="row"><b>Shipping report</b><small>Sample data</small></div>
+ <div class="tabs" role="group" aria-label="Report view" hidden><button aria-pressed="true" data-mode="0">Source PDF</button><button aria-pressed="false" data-mode="1">Extracted rows</button><button aria-pressed="false" data-mode="2">Sales totals</button></div>
+ <div class="output" aria-live="polite">
+ <div class="paper"><b>Shipment 1042 &nbsp; / &nbsp; January</b><p>Charleston, SC</p><hr>Bach &nbsp;·&nbsp; 8 units at $15<br>Mozart &nbsp;·&nbsp; 5 units at $20<hr><b>Shipment 1043 &nbsp; / &nbsp; February</b><p>Charlotte, NC</p><hr>Bach &nbsp;·&nbsp; 4 units at $15</div>
+ <div hidden><table><thead><tr><th>Order</th><th>Composer</th><th>Units</th><th>Sales</th></tr></thead><tbody><tr><td>1042</td><td>Bach</td><td>8</td><td>$120</td></tr><tr><td>1042</td><td>Mozart</td><td>5</td><td>$100</td></tr><tr><td>1043</td><td>Bach</td><td>4</td><td>$60</td></tr></tbody></table></div>
+ <div hidden><div class="row">Bach <b>$180</b></div><div class="bar"></div><div class="row">Mozart <b>$100</b></div><div class="bar short"></div><div class="row">Total sales <b>$280</b></div></div>
+ </div>
+</div></div></section>
+<section class="wrap section pair"><h2>Based in South Carolina.<br>Working nationwide.</h2><div><p>We work remotely with small and midsize businesses. Bring a sample report with sensitive details removed and show us what takes the most time. We’ll use the first half hour to figure out what’s worth automating.</p><a class="more" href="/pricing/">See rates and turnaround times <svg aria-hidden="true" class="ico arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a></div></section>
+</main>
+<section class="call"><div class="wrap row"><div><h2>Which task eats up your week?</h2><p>Walk us through it in a free 30-minute audit.</p></div><a class="btn" href="/contact/">Request a free audit <svg aria-hidden="true" class="ico arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a></div></section><footer><div class="wrap"><div class="row"><a href="/" class="brand" aria-label="Integral Data Systems home"><img src="/assets/ids.webp" width="76" height="76" alt="IDS"><span>Integral Data Systems</span></a><div class="footlinks"><a href="/services/">Services</a><a href="/portfolio/">Portfolio</a><a href="/pricing/">Pricing</a><a href="/faq/">FAQ</a><a href="/contact/">Contact</a></div></div>
+<div class="row fine"><span>© 2026 Integral Data Systems LLC</span><span>South Carolina · Serving clients nationwide</span><a href="mailto:inquiries@integraldata.info">inquiries@integraldata.info</a></div></div></footer>
 </body>
 </html>

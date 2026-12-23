@@ -1,248 +1,42 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="en-US">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>FAQ - IDS</title>
-  <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet"/>
-  <style>
-    /* smooth slide down/up on answers */
-    .answer {
-      max-height: 0;
-      overflow: hidden;
-      transition: max-height 0.6s ease-in-out;
-    }
-  </style>
-
-  <script defer>
-    function toggleMenu() {
-      const menu = document.getElementById('menu');
-      menu.classList.toggle('hidden');
-    }
-    function toggleAnswer(id) {
-      document.querySelectorAll('.answer').forEach(ans => {
-        if (ans.id === id) {
-          // if closed, open to its scrollHeight; if open, close it
-          if (ans.style.maxHeight && ans.style.maxHeight !== '0px') {
-            ans.style.maxHeight = '0px';
-          } else {
-            ans.style.maxHeight = ans.scrollHeight + 'px';
-          }
-        } else {
-          // close any other open answer
-          ans.style.maxHeight = '0px';
-        }
-      });
-    }
-  </script>
-  
-
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Frequently Asked Questions | Integral Data Systems</title>
+<meta name="description" content="Answers about data automation projects, software, pricing, file handling, turnaround, and remote support.">
+<link rel="canonical" href="https://integraldata.info/faq/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Integral Data Systems">
+<meta property="og:title" content="Frequently Asked Questions | Integral Data Systems">
+<meta property="og:description" content="Answers about data automation projects, software, pricing, file handling, turnaround, and remote support.">
+<meta property="og:url" content="https://integraldata.info/faq/">
+<meta property="og:image" content="https://integraldata.info/logo.png">
+<meta property="og:image:alt" content="Integral Data Systems logo">
+<link rel="icon" href="/favicon.ico">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="preload" href="/assets/700Bold.woff" as="font" type="font/woff" crossorigin>
+<link rel="stylesheet" href="/assets/site.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://integraldata.info/#organization", "name": "Integral Data Systems", "legalName": "Integral Data Systems LLC", "url": "https://integraldata.info/", "email": "inquiries@integraldata.info", "logo": "https://integraldata.info/logo.png", "areaServed": ["United States", "South Carolina"]}, {"@type": "WebSite", "@id": "https://integraldata.info/#website", "name": "Integral Data Systems", "url": "https://integraldata.info/", "publisher": {"@id": "https://integraldata.info/#organization"}}, {"@type": "WebPage", "url": "https://integraldata.info/faq/", "name": "Frequently Asked Questions | Integral Data Systems", "description": "Answers about data automation projects, software, pricing, file handling, turnaround, and remote support.", "isPartOf": {"@id": "https://integraldata.info/#website"}}]}</script>
+<script defer src="/assets/site.js"></script>
 </head>
-<body class="bg-gray-100 text-gray-800 flex flex-col min-h-screen">
-
-  <!-- Header -->
-  <header class="fixed inset-x-0 top-0 bg-white shadow z-50">
-    <div class="max-w-6xl mx-auto flex items-center justify-between px-4 py-4">
-      <a href="https://integraldata.info/" class="flex items-center space-x-3">
-        <img src="logo.png" alt="Logo" class="h-12 w-auto">
-        <span class="text-2xl font-bold text-blue-900">Integral Data Systems</span>
-      </a>
-      
-    <!-- Desktop-only burger -->
-    <button class="block md:hidden text-blue-900" onclick="toggleMenu()">
-      <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-              d="M4 6h16M4 12h16M4 18h16"/>
-      </svg>
-    </button>
-      
-      <nav class="hidden md:flex space-x-6">
-        <a href="https://integraldata.info/services/"     class="text-blue-700 hover:underline">Services</a>
-        <a href="https://integraldata.info/testimonials/" class="text-blue-700 hover:underline">Testimonials</a>
-        <a href="https://integraldata.info/portfolio/"    class="text-blue-700 hover:underline">Portfolio</a>
-        <a href="https://integraldata.info/pricing/"      class="text-blue-700 hover:underline">Pricing</a>
-        <a href="https://integraldata.info/faq/"          class="text-blue-700 hover:underline">FAQ</a>
-        <a href="https://integraldata.info/contact/"      class="text-blue-700 hover:underline">Contact</a>
-      </nav>
-    </div>
-
-    <nav id="menu" class="hidden md:hidden absolute top-full left-0 w-full bg-white shadow-md">
-      <div class="flex flex-col px-4 py-2 space-y-2">
-        <a href="https://integraldata.info/services/"     class="block text-blue-700 hover:bg-blue-50 rounded px-3 py-2">Services</a>
-        <a href="https://integraldata.info/testimonials/" class="block text-blue-700 hover:bg-blue-50 rounded px-3 py-2">Testimonials</a>
-        <a href="https://integraldata.info/portfolio/"    class="block text-blue-700 hover:bg-blue-50 rounded px-3 py-2">Portfolio</a>
-        <a href="https://integraldata.info/pricing/"      class="block text-blue-700 hover:bg-blue-50 rounded px-3 py-2">Pricing</a>
-        <a href="https://integraldata.info/faq/"          class="block text-blue-700 hover:bg-blue-50 rounded px-3 py-2">FAQ</a>
-        <a href="https://integraldata.info/contact/"      class="block text-blue-700 hover:bg-blue-50 rounded px-3 py-2">Contact</a>
-      </div>
-    </nav>
-    
-  </header>
-
-  <main class="flex-grow pt-28 px-4 pb-6 max-w-6xl mx-auto">
-    <h1 class="text-3xl font-bold text-center text-blue-800 mt-8">Frequently Asked Questions</h1>
-    <br><br>
-    <div class="space-y-4">
-      <!-- Q1 -->
-      <div>
-        <button onclick="toggleAnswer('a1')" class="w-full flex justify-between items-center font-semibold text-lg">
-          What services do you offer? <span>▼</span>
-        </button>
-        <div id="a1" class="answer">
-          <p class="mt-2">
-            We provide PDF extraction, Monarch/MDPS workflows, dashboard development, web scraping, and ongoing support packages. Learn more <a href="https://integraldata.info/services/" class="text-blue-600">here</a>.
-          </p>
-        </div>
-      </div>
-      <!-- Q2 -->
-      <div>
-        <button onclick="toggleAnswer('a2')" class="w-full flex justify-between items-center font-semibold text-lg">
-          How long does setup take? <span>▼</span>
-        </button>
-        <div id="a2" class="answer">
-          <p class="mt-2">
-            Initial setup and audit typically take 2–3 business days, depending on data complexity.
-          </p>
-        </div>
-      </div>
-      <!-- Q3 -->
-      <div>
-        <button onclick="toggleAnswer('a3')" class="w-full flex justify-between items-center font-semibold text-lg">
-          What tools do you use? <span>▼</span>
-        </button>
-        <div id="a3" class="answer">
-          <p class="mt-2">
-            We specialize in Altair Monarch, Python, Excel, Power BI, and custom web scraping scripts.
-          </p>
-        </div>
-      </div>
-      <!-- Q4 -->
-      <div>
-        <button onclick="toggleAnswer('a4')" class="w-full flex justify-between items-center font-semibold text-lg">
-          Can you integrate with our existing systems? <span>▼</span>
-        </button>
-        <div id="a4" class="answer">
-          <p class="mt-2">
-            Yes—whether it’s SQL databases, REST APIs, or cloud services, we can build connectors and automated pipelines.
-          </p>
-        </div>
-      </div>
-      <!-- Q5 -->
-      <div>
-        <button onclick="toggleAnswer('a5')" class="w-full flex justify-between items-center font-semibold text-lg">
-          Do you offer training? <span>▼</span>
-        </button>
-        <div id="a5" class="answer">
-          <p class="mt-2">
-            We provide personalized training sessions on your new dashboards and workflows to ensure your team is self-sufficient.
-          </p>
-        </div>
-      </div>
-      <!-- Q6 -->
-      <div>
-        <button onclick="toggleAnswer('a6')" class="w-full flex justify-between items-center font-semibold text-lg">
-          How is pricing structured? <span>▼</span>
-        </button>
-        <div id="a6" class="answer">
-          <p class="mt-2">
-            We have hourly rates, one-time project fees, and monthly maintenance plans—flexible to fit any budget. These <a href="https://integraldata.info/pricing/" class="text-blue-600">charts</a> contain more details.
-          </p>
-        </div>
-      </div>
-      <!-- Q7 -->
-      <div>
-        <button onclick="toggleAnswer('a7')" class="w-full flex justify-between items-center font-semibold text-lg">
-          What’s your turnaround time for support? <span>▼</span>
-        </button>
-        <div id="a7" class="answer">
-          <p class="mt-2">
-            Standard support requests are handled within 24 hours; urgent issues can be escalated for same-day response.
-          </p>
-        </div>
-      </div>
-      <!-- Q8 -->
-      <div>
-        <button onclick="toggleAnswer('a8')" class="w-full flex justify-between items-center font-semibold text-lg">
-          Do you offer sample work? <span>▼</span>
-        </button>
-        <div id="a8" class="answer">
-          <p class="mt-2">
-            Absolutely! Feel free to review our <a href="https://integraldata.info/portfolio/" class="text-blue-600">Project Portfolio</a> or we can provide a free data sample to demonstrate our capabilities.
-          </p>
-        </div>
-      </div>
-      <!-- Q9 -->
-      <div>
-        <button onclick="toggleAnswer('a9')" class="w-full flex justify-between items-center font-semibold text-lg">
-          How secure is my data? <span>▼</span>
-        </button>
-        <div id="a9" class="answer">
-          <p class="mt-2">
-            We follow best practices for encryption, access control, and data handling—your data never leaves your environment unless you authorize it.
-          </p>
-        </div>
-      </div>
-      <!-- Q10 -->
-      <div>
-        <button onclick="toggleAnswer('a10')" class="w-full flex justify-between items-center font-semibold text-lg">
-          Can you handle large datasets? <span>▼</span>
-        </button>
-        <div id="a10" class="answer">
-          <p class="mt-2">
-            Yes—our workflows scale to process millions of rows, parallelizing tasks where possible for speed.
-          </p>
-        </div>
-      </div>
-      <!-- Q11 -->
-      <div>
-        <button onclick="toggleAnswer('a11')" class="w-full flex justify-between items-center font-semibold text-lg">
-          What industries do you serve? <span>▼</span>
-        </button>
-        <div id="a11" class="answer">
-          <p class="mt-2">
-            We’ve worked with finance, healthcare, manufacturing, retail, and logistics clients, among others. See what out <a href="https://integraldata.info/testimonials/" class="text-blue-600">customers</a> are saying.
-          </p>
-        </div>
-      </div>
-      <!-- Q12 -->
-      <div>
-        <button onclick="toggleAnswer('a12')" class="w-full flex justify-between items-center font-semibold text-lg">
-          How do I get started? <span>▼</span>
-        </button>
-        <div id="a12" class="answer">
-          <p class="mt-2">
-            Just click “<a href="https://integraldata.info/contact/" class="text-blue-600">Contact Us</a>” in the footer or email us at <a href="mailto:your.email@example.com" class="text-blue-600">your.email@example.com</a> to schedule your free audit.
-          </p>
-        </div>
-      </div>
-    </div>
-  </main>
-
-  <!-- Footer (unchanged) -->
-  <footer class="bg-white border-t py-6 mt-auto">
-    <div class="max-w-6xl mx-auto px-4 grid grid-cols-3 items-center">
-      <!-- Left: Copyright -->
-      <div class="text-gray-600">&copy; 2025 Integral Data Systems LLC</div>
-      <!-- Center: Contact Us -->
-      <div class="text-center">
-        <a href="https://integraldata.info/contact/"
-           class="bg-blue-600 hover:bg-blue-700 text-white px-5 py-2 rounded">
-          Contact Us
-        </a>
-      </div>
-      <!-- Right: Mail icon, right-aligned -->
-      <div class="flex justify-end">
-        <a href="mailto:inquiries@integraldata.info"
-           class="flex w-8 h-8 bg-gray-400 hover:bg-blue-600 rounded-full items-center justify-center transition-colors">
-          <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5 text-white"
-               fill="none" stroke="currentColor" viewBox="0 0 24 24">
-            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                  d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8m-18 8h18V8H3v8z"/>
-          </svg>
-        </a>
-      </div>
-    </div>
-  </footer>
-
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header><div class="wrap top"><a href="/" class="brand" aria-label="Integral Data Systems home"><img src="/assets/ids.webp" width="76" height="76" alt="IDS"><span>Integral Data Systems</span></a>
+<nav aria-label="Main" id="nav"><div class="dropdown"><a href="/services/">Services</a><button type="button" aria-expanded="false" aria-controls="sub" aria-label="Service links"><svg aria-hidden="true" class="ico down" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></button><div id="sub" hidden><a href="/services/pdf-data-extraction/">PDF data extraction</a><a href="/services/business-process-automation/">Business process automation</a><a href="/services/reporting-dashboards/">Reporting &amp; dashboards</a><a href="/services/altair-monarch/">Altair Monarch &amp; MDPS</a><a href="/services/salesforce/">Salesforce administration &amp; development</a><a href="/services/excel-vba/">Excel &amp; VBA development</a><a href="/services/web-scraping/">Web scraping &amp; data feeds</a></div></div><a href="/portfolio/">Portfolio</a><a href="/pricing/">Pricing</a><a aria-current="page" href="/faq/">FAQ</a></nav>
+<div class="tools"><button id="find" aria-label="Search site" aria-haspopup="dialog" hidden><svg aria-hidden="true" class="ico search" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M18 10.5a7.5 7.5 0 1 1-15 0 7.5 7.5 0 0 1 15 0Zm-2.2 5.3 5.2 5.2"/></svg></button><a class="btn small" href="/contact/">Contact us <svg aria-hidden="true" class="ico out" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+<button id="menu" aria-label="Navigation" aria-expanded="false" aria-controls="nav" hidden><svg aria-hidden="true" class="ico menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M2 6h20M2 12h20M2 18h20"/></svg><svg aria-hidden="true" class="ico close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5l14 14M19 5 5 19"/></svg></button></div></div></header>
+<dialog aria-labelledby="search-label"><div class="row"><h2 id="search-label">Search the site</h2><button id="dismiss" aria-label="Close search"><svg aria-hidden="true" class="ico close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5l14 14M19 5 5 19"/></svg></button></div>
+<input type="search" id="query" aria-label="Search pages" placeholder="Try Excel, pricing, or invoices">
+<div id="results" aria-live="polite"></div></dialog>
+<main id="main">
+<section class="intro"><div class="wrap"><h1>Frequently asked questions</h1><p>Find out what to prepare, how long projects take, and what happens after delivery.</p></div></section><section class="wrap section"><div class="questions">
+<label id="filter" hidden>Search questions<input type="search" placeholder="Try support or turnaround"></label>
+<details><summary>What can you automate?<svg aria-hidden="true" class="ico plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16M12 4v16"/></svg></summary><p>Common requests include pulling line items out of PDFs, refreshing Excel workbooks, and routing Salesforce records for review. Browse <a href="/services/">all services</a> for examples.</p></details><details><summary>Where do you work?<svg aria-hidden="true" class="ico plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16M12 4v16"/></svg></summary><p>We’re based in South Carolina and work remotely with small and midsize businesses throughout the United States.</p></details><details><summary>What happens during a free audit?<svg aria-hidden="true" class="ico plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16M12 4v16"/></svg></summary><p>We spend 30 minutes walking through a recurring task with you. Show us what comes in, the steps you take, and the result you need. We’ll discuss what can be automated and what still needs a person to review it.</p></details><details><summary>What should I send with my request?<svg aria-hidden="true" class="ico plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16M12 4v16"/></svg></summary><p>Describe the file types, approximate number of records, frequency, and desired output. Leave out passwords and confidential or personal data. We can discuss how to share a redacted example after you get in touch.</p></details><details><summary>How long does a project take?<svg aria-hidden="true" class="ico plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16M12 4v16"/></svg></summary><p>Initial setup and review typically take two to three business days. Full project timing depends on scope. Expedited and immediate service guarantee results within 48 and 24 hours respectively, starting when the statement of work is complete.</p></details><details><summary>How much does it cost?<svg aria-hidden="true" class="ico plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16M12 4v16"/></svg></summary><p>Data cleanup starts at $60 per hour. Dashboards start at $300. See the <a href="/pricing/">rate table and estimator</a> for more options.</p></details><details><summary>Can I see an example?<svg aria-hidden="true" class="ico plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16M12 4v16"/></svg></summary><p>The <a href="/portfolio/">portfolio demo</a> shows how we turn monthly shipping PDFs into a report of sales by composer and region.</p></details><details><summary>Do I need new software?<svg aria-hidden="true" class="ico plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16M12 4v16"/></svg></summary><p>Tell us which tools you already use. We’ll check whether Excel, Power BI, Salesforce, or Altair Monarch can handle the job and flag any licensing needs before you commit.</p></details><details><summary>Do you offer ongoing support?<svg aria-hidden="true" class="ico plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16M12 4v16"/></svg></summary><p>The $200 monthly plan covers four hours of maintenance. We handle standard support requests within 24 hours. Urgent issues can be escalated for a same-day response.</p></details>
+<p id="empty" role="status" hidden>No matches. Try another term or <a href="/contact/">ask us directly</a>.</p></div></section>
+</main>
+<section class="call"><div class="wrap row"><div><h2>Which task eats up your week?</h2><p>Walk us through it in a free 30-minute audit.</p></div><a class="btn" href="/contact/">Request a free audit <svg aria-hidden="true" class="ico arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a></div></section><footer><div class="wrap"><div class="row"><a href="/" class="brand" aria-label="Integral Data Systems home"><img src="/assets/ids.webp" width="76" height="76" alt="IDS"><span>Integral Data Systems</span></a><div class="footlinks"><a href="/services/">Services</a><a href="/portfolio/">Portfolio</a><a href="/pricing/">Pricing</a><a href="/faq/">FAQ</a><a href="/contact/">Contact</a></div></div>
+<div class="row fine"><span>© 2026 Integral Data Systems LLC</span><span>South Carolina · Serving clients nationwide</span><a href="mailto:inquiries@integraldata.info">inquiries@integraldata.info</a></div></div></footer>
 </body>
 </html>
